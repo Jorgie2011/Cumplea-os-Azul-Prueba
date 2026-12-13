@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05050b">
+  <meta name="description" content="Un pequeño universo preparado con cariño para Azul.">
+  <title>Para Azul 💙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+  <div id="flower-transition" class="flower-transition hidden" aria-hidden="true"></div>
+  <button id="music-toggle" class="music-toggle global-music" aria-label="Reproducir música"><span id="music-icon">▶</span><span id="music-label">Música</span></button>
+  <section id="gate" class="screen gate-screen">
+    <div class="gate-card">
+      <div class="tiny-stars">✦　✧　✦</div>
+      <p class="eyebrow">UN PEQUEÑO SECRETO</p>
+      <h1>Para Azul</h1>
+      <p class="gate-copy">Introduce nuestra fecha especial</p>
+      <div id="password-display" class="password-display" aria-live="polite">__/__/____</div>
+      <div class="keypad" aria-label="Teclado numérico">
+        <button class="key" data-key="1">1</button><button class="key" data-key="2">2</button><button class="key" data-key="3">3</button>
+        <button class="key" data-key="4">4</button><button class="key" data-key="5">5</button><button class="key" data-key="6">6</button>
+        <button class="key" data-key="7">7</button><button class="key" data-key="8">8</button><button class="key" data-key="9">9</button>
+        <button class="key key-muted" data-key="clear">⌫</button><button class="key" data-key="0">0</button><button class="key key-muted" data-key="enter">↵</button>
+      </div>
+      <p id="gate-message" class="gate-message">Nuestra fecha: 25/10/2026</p>
+    </div>
+  </section>
+
+  <section id="home" class="screen home-screen hidden">
+    <header class="topbar">
+      <div class="brand-mark">✧ PARA AZUL ✧</div>
+      <div class="counter-wrap">
+        <span class="counter-label">Desde que comenzó nuestra historia</span>
+        <div id="relationship-counter" class="counter">0 días · 00:00:00</div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="glass-panel letters-panel">
+        <div class="panel-heading">
+          <span class="ornament">✦</span>
+          <h2>CARTAS</h2>
+          <span class="ornament">✦</span>
+        </div>
+        <p class="panel-subtitle">Siete pequeños capítulos antes de tu día.</p>
+        <div id="letters-grid" class="letters-grid"></div>
+        <p class="panel-footnote">Elige una carta para abrirla.</p>
+      </section>
+
+      <section class="glass-panel birthday-panel">
+        <div class="birthday-icon">♡</div>
+        <div class="birthday-copy">
+          <p class="eyebrow">UN DÍA MUY ESPECIAL</p>
+          <h2>Espera tu cumpleaños</h2>
+          <p id="birthday-status">Una sorpresa te espera el 1 de enero.</p>
+        </div>
+        <button id="birthday-open" class="gold-button">Leer más</button>
+      </section>
+      <footer class="footer-note">Hecho con cariño, para ti. <span>💙</span></footer>
+    </main>
+  </section>
+
+  <section id="letter-view" class="screen letter-screen hidden">
+    <div class="letter-shell">
+      <button class="back-button" data-back>← Volver a las cartas</button>
+      <article id="letter-content" class="letter-paper"></article>
+    </div>
+  </section>
+
+  <section id="birthday-view" class="screen birthday-screen hidden">
+    <div id="heart-rain" aria-hidden="true"></div>
+    <div class="birthday-letter-shell">
+      <button class="back-button birthday-back" data-back>← Volver</button>
+      <article id="birthday-content" class="birthday-paper"></article>
+    </div>
+  </section>
+
+  <audio id="audio-main" preload="auto" loop src="musica/la-gloria-eres-tu.mp3"></audio>
+  <audio id="audio-letters" preload="auto" loop src="musica/lovers-rock.mp3"></audio>
+  <audio id="audio-birthday" preload="auto" loop src="musica/lover-is-a-day.mp3"></audio>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
