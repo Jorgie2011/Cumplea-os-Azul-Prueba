@@ -540,10 +540,11 @@ $("#music-toggle").addEventListener("click", async () => {
       await audio.play();
       isPlaying = true;
       await fadeVolume(audio, 0, 0.85, 600);
-    } catch (error) {
-      isPlaying = false;
-      showToast("No se pudo iniciar el audio. Comprueba los archivos MP3.");
-    }
+  } catch (error) {
+    isPlaying = false;
+    console.error("ERROR DE AUDIO:", error);
+    showToast("Error: " + error.name + " - " + error.message);
+  }
   }
   updateMusicButton();
 });
