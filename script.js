@@ -3,7 +3,7 @@
 // TEST_MODE = true deja las siete cartas y el cumpleaños abiertos.
 // Para la versión definitiva, cambiarlo a false.
 // =========================================================
-const TEST_MODE = true;
+const TEST_MODE = false;
 const RELATIONSHIP_START = "2026-10-25T00:00:00-05:00";
 const LIMA_TIME_ZONE = "America/Lima";
 const PASSWORD = "25102026";
